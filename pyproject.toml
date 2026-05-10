@@ -1,0 +1,14 @@
+[project]
+name = "zone-player-detection"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "easyocr>=1.7.2",
+    "inference-sdk>=0.12.0",
+    "opencv-contrib-python>=4.13.0.92",
+    "rapidfuzz>=3.14.3",
+    "ultralytics>=8.3.246",
+    "yt-dlp>=2025.12.8",
+]
